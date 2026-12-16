@@ -5,36 +5,49 @@
   <br>
   <img src="https://img.shields.io/badge/kelsz.dev-311951?style=flat-square&amp;logo=googlechrome&amp;logoColor=CFADFF" alt="kelsz.dev" height="27">
   <img src="https://img.shields.io/badge/Manila%2C_PH-311951?style=flat-square&amp;logo=googlemaps&amp;logoColor=CFADFF" alt="Manila, PH" height="27">
-  <img src="https://img.shields.io/badge/Open_to_freelance-311951?style=flat-square&amp;logo=freelancer&amp;logoColor=CFADFF" alt="Open to freelance" height="27">
-</div><img src="https://img.shields.io/badge/01-7039BD?style=flat-square" alt="01" height="23">  GitHub Activity
-<img src="https://gh-heat.anishroy.com/api/KELSZ22/svg?theme=purple&amp;darkMode=true&amp;bg=110E1B&amp;colors=272039,51358C,8053D6,A67BFF,D6BEFF&amp;textColor=CFC4E6&amp;shape=square&amp;radius=2&amp;borderWidth=0&amp;cellSize=12&amp;cellGap=3&amp;padding=18&amp;fontSize=12" width="100%" alt="Daily GitHub contributions for KELSZ22 over the past year. Brighter purple squares mean more contributions."><img src="https://streak-stats.demolab.com/?user=KELSZ22&amp;hide_border=true&amp;border_radius=8&amp;background=211334&amp;card_width=820&amp;card_height=175&amp;timezone=Asia%2FManila&amp;ring=A67BFF&amp;fire=D6BEFF&amp;currStreakNum=F6F2FF&amp;sideNums=F6F2FF&amp;currStreakLabel=D6BEFF&amp;sideLabels=D6BEFF&amp;dates=BFB1D9&amp;stroke=493464" width="100%" alt="KELSZ22’s total contributions, current streak and longest streak"><img src="https://img.shields.io/badge/02-7039BD?style=flat-square" alt="02" height="23">  About
+  <a href="https://www.linkedin.com/in/michael-sabino-b0bab02b3"><img src="https://img.shields.io/badge/in-LinkedIn-311951?style=flat-square&amp;labelColor=6639A6" alt="LinkedIn" height="27"></a>
+  <img src="https://vbr.nathanchung.dev/badge?page_id=kelsz22.github.profile&amp;hit=true&amp;text=Profile_views&amp;style=flat-square&amp;lcolor=311951&amp;color=7039BD" alt="Profile views" height="27">
+</div>
+
+## GitHub Activity
+
+<img src="https://gh-heat.anishroy.com/api/KELSZ22/svg?theme=purple&amp;darkMode=true&amp;bg=110E1B&amp;colors=272039,51358C,8053D6,A67BFF,D6BEFF&amp;textColor=CFC4E6&amp;shape=square&amp;radius=2&amp;borderWidth=0&amp;cellSize=12&amp;cellGap=3&amp;padding=18&amp;fontSize=12" width="100%" alt="Daily GitHub contributions for KELSZ22 over the past year. Brighter purple squares mean more contributions.">
+
+<img src="https://streak-stats.demolab.com/?user=KELSZ22&amp;hide_border=true&amp;border_radius=8&amp;background=211334&amp;card_width=820&amp;card_height=175&amp;timezone=Asia%2FManila&amp;ring=A67BFF&amp;fire=D6BEFF&amp;currStreakNum=F6F2FF&amp;sideNums=F6F2FF&amp;currStreakLabel=D6BEFF&amp;sideLabels=D6BEFF&amp;dates=BFB1D9&amp;stroke=493464" width="100%" alt="KELSZ22’s total contributions, current streak and longest streak">
+
+## About
+
 <table>
 <tr>
-<td width="58%" valign="top">I’m Michael, a developer based in Manila. I build Shopify storefronts and the web and mobile tools that teams use behind the scenes.
-const michael = {
-  web: ["React", "Next.js", "Laravel"],
-  mobile: "React Native",
-  commerce: "Shopify"
-};
+<td width="58%" valign="top">
+  <p>Full Stack Developer with 2+ years of hands-on experience building and maintaining web, mobile, and e-commerce applications. Experienced in frontend development using React, Next.js, React Native, and TypeScript, with backend development experience in Laravel, PHP, and REST API integration.</p>
+  <p>Also experienced in Shopify theme customization, storefront optimization, and third-party integrations. Capable of developing application features across frontend and backend systems, collaborating with teams and clients, and delivering maintainable solutions from development through deployment.</p>
 </td>
 <td width="42%" valign="top">
   <strong>⚡ Right now</strong><br><br>
   🛍️ <strong>Shopify Developer</strong><br>
   <sub>Launch to Profit Media</sub><br><br>
-  💼 <strong>Freelance Full Stack Developer</strong><br><br>
   🏆 <strong>Project lead on 2 apps</strong><br><br>
   🎓 <strong>BS Computer Engineering</strong><br>
   <sub>Universidad de Manila</sub>
 </td>
 </tr>
-</table><img src="https://img.shields.io/badge/03-7039BD?style=flat-square" alt="03" height="23">  Tech Stack
+</table>
+
+## Tech Stack and Skills
+
 <table>
 <tr>
   <td width="26%"><strong>🛒 E-Commerce</strong></td>
   <td width="74%">
     <img src="https://img.shields.io/badge/Shopify-261D39?style=flat-square&amp;logo=shopify&amp;logoColor=9AD55D" alt="Shopify" height="24">
-    <img src="https://img.shields.io/badge/Theme_development-261D39?style=flat-square" alt="Theme development" height="24">
-    <img src="https://img.shields.io/badge/App_integrations-261D39?style=flat-square" alt="App integrations" height="24">
+    <img src="https://img.shields.io/badge/Shopify_Admin-261D39?style=flat-square&amp;logo=shopify&amp;logoColor=9AD55D" alt="Shopify Admin" height="24">
+    <img src="https://img.shields.io/badge/Theme_Development-261D39?style=flat-square" alt="Theme Development" height="24">
+    <img src="https://img.shields.io/badge/App_Integration-261D39?style=flat-square" alt="App Integration" height="24">
+    <img src="https://img.shields.io/badge/Shopify_App_Development-261D39?style=flat-square&amp;logo=shopify&amp;logoColor=9AD55D" alt="Shopify App Development" height="24">
+    <img src="https://img.shields.io/badge/Speed_Optimization-261D39?style=flat-square" alt="Speed Optimization" height="24">
+    <img src="https://img.shields.io/badge/Automation-261D39?style=flat-square" alt="Automation" height="24">
+    <img src="https://img.shields.io/static/v1?label=&amp;message=A%2FB+Testing&amp;color=261D39&amp;style=flat-square" alt="A/B Testing" height="24">
   </td>
 </tr>
 <tr>
@@ -113,7 +126,10 @@ const michael = {
     <img src="https://img.shields.io/badge/Visual_Studio_Code-261D39?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzRCRkZGIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBmaWxsPSIjNzRCRkZGIiBzdHJva2U9Im5vbmUiIGQ9Ik0xNyAxIDcgMTAgMyA3IDEgOWw0IDMtNCA0IDIgMiA0LTMgMTAgOCA2LTJWM1pNMTcgN3YxMGwtNy01WiIgZmlsbC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B" alt="Visual Studio Code" height="24">
   </td>
 </tr>
-</table><img src="https://img.shields.io/badge/04-7039BD?style=flat-square" alt="04" height="23">  Featured Work
+</table>
+
+## Featured Work
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -159,15 +175,49 @@ const michael = {
   <img src="https://img.shields.io/badge/Ionic-341E51?style=flat-square" alt="Ionic">
 </td>
 </tr>
-</table><img src="https://img.shields.io/badge/05-7039BD?style=flat-square" alt="05" height="23">  Journey
-Role	Company	Period
-🟣 Shopify Developer	Launch to Profit Media	2026 – Present
-🟣 Freelance Full Stack Developer	Self-employed	2026 – Present
-⚪ Full Stack Web Developer	SpringboardPH	Apr – Dec 2025
-⚪ Web Developer Intern	Springboard Philippines	Jan 2025
-⚪ Web Developer Intern	Negosyante IT Solution	2024
-⚪ Java Developer Intern	Intellyx ICT	2023
-Certifications & Training
+</table>
+
+<h2>Journey</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th align="left" scope="col">Role</th>
+      <th align="left" scope="col">Company</th>
+      <th align="left" scope="col">Period</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>🟣 <strong>Shopify Developer</strong></td>
+      <td>Launch to Profit Media</td>
+      <td>2026 – Present</td>
+    </tr>
+    <tr>
+      <td>⚪ <strong>Full Stack Web Developer</strong></td>
+      <td>SpringboardPH</td>
+      <td>Apr – Dec 2025</td>
+    </tr>
+    <tr>
+      <td>⚪ <strong>Web Developer Intern</strong></td>
+      <td>Springboard Philippines</td>
+      <td>Jan 2025</td>
+    </tr>
+    <tr>
+      <td>⚪ <strong>Web Developer Intern</strong></td>
+      <td>Negosyante IT Solution</td>
+      <td>2024</td>
+    </tr>
+    <tr>
+      <td>⚪ <strong>Java Developer Intern</strong></td>
+      <td>Intellyx ICT</td>
+      <td>2023</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>Certifications &amp; Training</strong></p>
+
 <p>
   <img src="https://img.shields.io/badge/TESDA_Java_NC_III-302044?style=flat-square" alt="TESDA Java NC III">
   <img src="https://img.shields.io/badge/Security_Incident_Handling_Level_1-302044?style=flat-square" alt="Security Incident Handling Level 1">
@@ -176,4 +226,6 @@ Certifications & Training
   <img src="https://img.shields.io/badge/Developing_Designs_for_UI-302044?style=flat-square" alt="Developing Designs for UI">
   <img src="https://img.shields.io/badge/Frontend_Bootcamp-302044?style=flat-square" alt="Frontend Bootcamp">
   <img src="https://img.shields.io/badge/Data_Analytics_Bootcamp-302044?style=flat-square" alt="Data Analytics Bootcamp">
-</p><img src="https://capsule-render.vercel.app/api?type=waving&amp;height=70&amp;section=footer&amp;color=0:32145C,52:8B51DE,100:32145C" alt="" width="100%">
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;height=70&amp;section=footer&amp;color=0:32145C,52:8B51DE,100:32145C" alt="" width="100%">
